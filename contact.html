@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Contact Aurelle by WhatsApp, phone or email.">
+    <title>Contact | Aurelle</title>
+
+    <!-- Bootstrap 5.3 (public CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============ HEADER ============ -->
+    <header class="site-header" id="header">
+        <a href="/index.html" class="hd-logo" aria-label="Aurelle home">AURELLE</a>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main">
+            <ul>
+                <li><button type="button" data-mega="fans">fans</button></li>
+                <li><button type="button" data-mega="lighting">lighting</button></li>
+                <li><a href="/journal.html">journal</a></li>
+                <li><a href="/story.html">story</a></li>
+                <li><a href="/contact.html">contact</a></li>
+                <li><a href="/shop.html">shop</a></li>
+                <li class="nav-news">
+                    <p>Subscribe to newsletter</p>
+                    <a class="hd-subscribe" href="/newsletter.html">Subscribe</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header-tools">
+            <button type="button" class="hd-btn hd-lang" data-open-lang>EN</button>
+            <button type="button" class="hd-btn menu-toggle" id="menuToggle" aria-label="Open menu"
+                aria-expanded="false"><span></span></button>
+        </div>
+    </header>
+
+    <!-- full-screen menu: Fans -->
+    <section class="mega" id="mega-fans" role="dialog" aria-label="Fans">
+        <div class="mega-top">
+            <a href="/index.html" class="hd-logo">AURELLE</a>
+            <ul class="mega-nav">
+                <li><button type="button" class="hd-btn" data-mega="fans">fans</button></li>
+                <li><button type="button" class="hd-btn" data-mega="lighting">lighting</button></li>
+                <li><a href="/journal.html">journal</a></li>
+                <li><a href="/story.html">story</a></li>
+                <li><a href="/contact.html">contact</a></li>
+                <li><a href="/shop.html">shop</a></li>
+            </ul>
+            <div class="mega-right">
+                <button type="button" class="hd-btn hd-lang" data-open-lang>EN</button>
+                <button type="button" class="hd-btn mega-close" data-close aria-label="Close">&larr;</button>
+            </div>
+        </div>
+        <div class="mega-body">
+            <div class="prods-list">
+                <button type="button" class="hd-btn mega-back" data-close>&larr; BACK</button>
+                <ul>
+                    <li><a href="/fans/solis.html">Solis</a></li>
+                    <li><a href="/fans/woodie.html">Woodie</a></li>
+                    <li><a href="/fans/tube.html">Tube</a></li>
+                    <li><a href="/fans/contemporary.html">Contemporary</a></li>
+                    <li><a href="/fans/signature.html">Signature</a></li>
+                    <li><a href="/fans/aeratron.html">Aeratron</a></li>
+                </ul>
+            </div>
+            <div class="prods-list small">
+                <ul>
+                    <li><a href="/fans/all-products.html">all products</a></li>
+                    <li><a href="/fans/new-collections.html">new collections</a></li>
+                    <li><a href="/warranty.html">warranty registration</a></li>
+                    <li><a href="/catalogues.html">Catalogues</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- full-screen menu: Lighting -->
+    <section class="mega" id="mega-lighting" role="dialog" aria-label="Lighting">
+        <div class="mega-top">
+            <a href="/index.html" class="hd-logo">AURELLE</a>
+            <ul class="mega-nav">
+                <li><button type="button" class="hd-btn" data-mega="fans">fans</button></li>
+                <li><button type="button" class="hd-btn" data-mega="lighting">lighting</button></li>
+                <li><a href="/journal.html">journal</a></li>
+                <li><a href="/story.html">story</a></li>
+                <li><a href="/contact.html">contact</a></li>
+                <li><a href="/shop.html">shop</a></li>
+            </ul>
+            <div class="mega-right">
+                <button type="button" class="hd-btn hd-lang" data-open-lang>EN</button>
+                <button type="button" class="hd-btn mega-close" data-close aria-label="Close">&larr;</button>
+            </div>
+        </div>
+        <div class="mega-body">
+            <div class="prods-list">
+                <button type="button" class="hd-btn mega-back" data-close>&larr; BACK</button>
+                <ul>
+                    <li><a href="/lighting/belo.html">Belo</a></li>
+                    <li><a href="/lighting/enso.html">Ensō</a></li>
+                </ul>
+            </div>
+            <div class="prods-list small">
+                <ul>
+                    <li><a href="/lighting/all-products.html">all lighting</a></li>
+                    <li><a href="/lighting/new-collection.html">new collections</a></li>
+                    <li><a href="/warranty.html">warranty registration</a></li>
+                    <li><a href="/catalogues.html">Catalogues</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- change-country overlay -->
+    <section class="lang-frame" id="langFrame" role="dialog" aria-label="Change Country">
+        <div class="lang-top">
+            <span class="hd-logo">AURELLE</span>
+            <button type="button" class="hd-btn mega-close" data-close-lang aria-label="Close">&times;</button>
+        </div>
+        <div class="lang-menu">
+            <h4>Change Country</h4>
+            <ul>
+                <li><a href="/index.html">global site</a></li>
+                <li><a href="/index-zh.html">mandarin</a></li>
+            </ul>
+        </div>
+    </section>
+
+
+    <!-- 1) STYLE -->
+    <style>
+        .contact-section {
+            padding: 140px 24px 90px;
+            background: var(--paper, #fff);
+        }
+
+        .contact-head {
+            max-width: 720px;
+            margin: 0 auto 56px;
+            text-align: center;
+        }
+
+        .contact-head h1 {
+            font-size: clamp(32px, 5vw, 56px);
+            font-weight: 300;
+            margin-bottom: 12px;
+        }
+
+        .contact-head p {
+            color: #777;
+            margin: 0;
+        }
+
+        .contact-list {
+            max-width: 720px;
+            margin: 0 auto;
+            border-top: 1px solid #ddd;
+        }
+
+        .contact-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 28px 4px;
+            border-bottom: 1px solid #ddd;
+            color: #111;
+            text-decoration: none;
+            transition: padding-left .25s ease, background .25s ease;
+        }
+
+        .contact-link:hover {
+            padding-left: 16px;
+            background: #f6f6f6;
+            color: #111;
+        }
+
+        .contact-link small {
+            display: block;
+            font-size: 12px;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 6px;
+        }
+
+        .contact-link strong {
+            font-weight: 400;
+            font-size: clamp(18px, 2.6vw, 26px);
+            word-break: break-all;
+        }
+
+        .contact-arrow {
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+    </style>
+
+    <!-- 1) HTML -->
+    <section class="contact-section">
+        <article class="contact-head">
+            <h1>Contact us</h1>
+            <p>Tap a link below and it opens straight in the right app.</p>
+        </article>
+
+        <article class="contact-list">
+
+            <!-- opens WhatsApp chat -->
+            <a class="contact-link" href="https://wa.me/919008506471" target="_blank" rel="noopener">
+                <span>
+                    <small>WhatsApp</small>
+                    <strong>+91 90085 06471</strong>
+                </span>
+                <span class="contact-arrow">&rarr;</span>
+            </a>
+
+            <!-- opens the phone dialer -->
+            <a class="contact-link" href="tel:+919008506471">
+                <span>
+                    <small>Call</small>
+                    <strong>+91 90085 06471</strong>
+                </span>
+                <span class="contact-arrow">&rarr;</span>
+            </a>
+
+            <!-- each mailto opens the user's email app -->
+            <a class="contact-link" href="mailto:hello@amjxiaoxia.com">
+                <span>
+                    <small>General enquiries</small>
+                    <strong>hello@amjxiaoxia.com</strong>
+                </span>
+                <span class="contact-arrow">&rarr;</span>
+            </a>
+
+            <a class="contact-link" href="mailto:sales@amjxiaoixa.com">
+                <span>
+                    <small>Sales</small>
+                    <strong>sales@amjxiaoixa.com</strong>
+                </span>
+                <span class="contact-arrow">&rarr;</span>
+            </a>
+
+            <a class="contact-link" href="mailto:Service@amjxiaoxia.com">
+                <span>
+                    <small>Service</small>
+                    <strong>Service@amjxiaoxia.com</strong>
+                </span>
+                <span class="contact-arrow">&rarr;</span>
+            </a>
+
+        </article>
+    </section>
+
+    <!-- 1) SCRIPT : none needed, the links do all the work -->
+
+
+    <!-- ============ BIG FOOTER ============ -->
+    <footer class="big-footer">
+        <div class="big-footer-inner">
+            <div class="row g-5">
+                <div class="col-12 col-lg-5">
+                    <h2 class="bf-lead">Soft light. Quiet air. Made to last.</h2>
+                    <form class="bf-news" onsubmit="event.preventDefault()">
+                        <input type="email" class="form-control" placeholder="Your email address"
+                            aria-label="Email address" required>
+                        <button type="submit" class="btn btn-outline-light rounded-0 btn-cta">Subscribe</button>
+                    </form>
+                </div>
+
+                <div class="col-12 col-lg-7">
+                    <div class="row g-4 bf-links">
+                        <div class="col-6 col-md-3">
+                            <h6 class="bf-title">Fans</h6>
+                            <a href="/fans/solis.html">Solis</a>
+                            <a href="/fans/woodie.html">Woodie</a>
+                            <a href="/fans/tube.html">Tube</a>
+                            <a href="/fans/contemporary.html">Contemporary</a>
+                            <a href="/fans/signature.html">Signature</a>
+                            <a href="/fans/aeratron.html">Aeratron</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h6 class="bf-title">Lighting</h6>
+                            <a href="/lighting/belo.html">Belo</a>
+                            <a href="/lighting/enso.html">Ensō</a>
+                            <a href="/lighting/new-collection.html">New collections</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h6 class="bf-title">Company</h6>
+                            <a href="/story.html">Story</a>
+                            <a href="/journal.html">Journal</a>
+                            <a href="/contact.html">Contact</a>
+                            <a href="/where-to-buy.html">Where to buy</a>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h6 class="bf-title">Support</h6>
+                            <a href="/warranty.html">Warranty registration</a>
+                            <a href="/catalogues.html">Catalogues</a>
+                            <a href="/faq.html">FAQ</a>
+                            <a href="/terms.html">Terms And Conditions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bf-contact d-flex flex-column flex-md-row justify-content-between gap-3">
+                <div>
+                    <p>Questions about a product or an order?</p>
+                    <a href="mailto:hello@example.com">hello@example.com</a>
+                </div>
+                <div class="text-md-end">
+                    <p>Showroom hours</p>
+                    <p>Mon – Sat, 10:00 – 18:00</p>
+                </div>
+            </div>
+
+            <div class="bf-wordmark" aria-hidden="true">AURELLE</div>
+        </div>
+    </footer>
+
+    <!-- ============ SMALL FOOTER ============ -->
+    <div class="site-footer">
+        <div class="foot-row">
+            <h6>Copyright &copy; Aurelle 2026</h6>
+            <div class="foot-links">
+                <a href="/terms.html">Terms And Conditions</a>
+                <a href="/faq.html">FAQ</a>
+            </div>
+            <div class="foot-links right">
+                <a href="/contact.html">Contact</a>
+                <a href="/newsletter.html">Newsletter</a>
+                <a href="/catalogues.html">Catalogues</a>
+            </div>
+            <div class="socials">
+                <a href="#" aria-label="LINE">L</a>
+                <a href="#" aria-label="Instagram">Ig</a>
+                <a href="#" aria-label="Facebook">Fb</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- BACK TO TOP -->
+    <a href="#" id="top" aria-label="Back to top">&uarr;</a>
+
+    <script src="./script.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
